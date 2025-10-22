@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/bai1/bai1.iml" filepath="$PROJECT_DIR$/bai1/bai1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai2/bai2.iml" filepath="$PROJECT_DIR$/bai2/bai2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/buoi18.iml" filepath="$PROJECT_DIR$/buoi18.iml" />
+      <module fileurl="file://$PROJECT_DIR$/optional/optional.iml" filepath="$PROJECT_DIR$/optional/optional.iml" />
+      <module fileurl="file://$PROJECT_DIR$/thucHanh1/thucHanh1.iml" filepath="$PROJECT_DIR$/thucHanh1/thucHanh1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/thucHanh2/thucHanh2.iml" filepath="$PROJECT_DIR$/thucHanh2/thucHanh2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/thucHanh3/thucHanh3.iml" filepath="$PROJECT_DIR$/thucHanh3/thucHanh3.iml" />
+    </modules>
+  </component>
+</project>
